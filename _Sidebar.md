@@ -2,5 +2,6 @@
 * [Project Plan](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Project-Plan)
 * [System Features](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/System-Features)
 * [Design](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Design)
+  * [Mockups](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Design/Mockups)
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Design-Decisions-and-Research)
 * [Team Members](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Team-Members)

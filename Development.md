@@ -54,5 +54,4 @@ It is highly encouraged to follow this link and understand git branching model e
 ## Don't' know where to start? 
 There are usually several TODO comments scattered around the codebase, maybe
 check them out and see if you have ideas, or can help with them. Also, check
-the [open issues](https://github.com/muatik/Swe573HW2016F/issues) in case there's something that sparks your interest. What about documentation? if you're fluent in English (or notice
-any error), why not help with that? 
+the [open issues](https://github.com/muatik/Swe573HW2016F/issues) in case there's something that sparks your interest. What about documentation? 

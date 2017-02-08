@@ -1,4 +1,5 @@
 * [CoolName Home](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki)
+* [Contribution Guidelines](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Development)
 * [Project Plan](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Project-Plan)
 * [System Features](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/System-Features)
 * [Design](https://github.com/SWE574-RenameMe/swe574-CoolName/wiki/Design)

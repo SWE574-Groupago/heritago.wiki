@@ -1,4 +1,4 @@
-Sample use case scenario
+Sample use case scenario template
 
 **1 Login Use Case**
 

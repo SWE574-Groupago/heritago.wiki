@@ -1,4 +1,4 @@
-* [CoolName Home](https://github.com/SWE574-RenameMe/heritago/wiki)
+* [Heritago Home](https://github.com/SWE574-RenameMe/heritago/wiki)
 * [Project Description](https://github.com/SWE574-RenameMe/heritago/wiki/Project-Description)
 * [Contribution Guidelines](https://github.com/SWE574-RenameMe/heritago/wiki/Development)
 * [Project Plan](https://github.com/SWE574-RenameMe/heritago/wiki/Project-Plan)

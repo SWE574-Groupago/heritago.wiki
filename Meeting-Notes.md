@@ -1,1 +1,1 @@
-Use this area to log meetings and note action items.
+Use this area to log meetings and note action items, also time spent during meeting.

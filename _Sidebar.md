@@ -3,7 +3,7 @@
 * [Contribution Guidelines](https://github.com/SWE574-RenameMe/heritago/wiki/Development)
 * [Project Plan](https://github.com/SWE574-RenameMe/heritago/wiki/Project-Plan)
 * [List of Requirements](https://github.com/SWE574-RenameMe/heritago/wiki/List-of-Requirements)
-  * [Probing Questions](https://github.com/SWE574-RenameMe/heritago/wiki/List-of-Requirements/Probing-Questions)
+  * [Probing Questions](https://github.com/SWE574-RenameMe/heritago/wiki/Probing-Questions)
 * [System Features](https://github.com/SWE574-RenameMe/heritago/wiki/System-Features)
 * [Design](https://github.com/SWE574-RenameMe/heritago/wiki/Design)
   * [Mockups](https://github.com/SWE574-RenameMe/heritago/wiki/Design/Mockups)

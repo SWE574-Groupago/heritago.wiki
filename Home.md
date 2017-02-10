@@ -1,1 +1,1 @@
-Project CoolName is a collaborative project done for Bogazici University SWE 574 course.
+Project Heritago is a collaborative project done for Bogazici University SWE 574 course.

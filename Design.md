@@ -1,1 +1,1 @@
-All the design decisions and documents will be placed underneath.
+All the design documents will be placed underneath.

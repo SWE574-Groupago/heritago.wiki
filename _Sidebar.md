@@ -6,6 +6,6 @@
   * [Probing Questions](https://github.com/SWE574-RenameMe/heritago/wiki/Probing-Questions)
 * [System Features](https://github.com/SWE574-RenameMe/heritago/wiki/System-Features)
 * [Design](https://github.com/SWE574-RenameMe/heritago/wiki/Design)
-  * [Mockups](https://github.com/SWE574-RenameMe/heritago/wiki/Design/Mockups)
+  * [Mockups](https://github.com/SWE574-RenameMe/heritago/wiki/Mockups)
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/heritago/wiki/Design-Decisions-and-Research)
 * [Team Members](https://github.com/SWE574-RenameMe/heritago/wiki/Team-Members)

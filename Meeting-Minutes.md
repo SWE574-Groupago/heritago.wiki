@@ -1,1 +1,0 @@
-Minutes of the past meetings will be found here.

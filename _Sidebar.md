@@ -12,5 +12,5 @@
   * [Activity Diagrams](https://github.com/SWE574-RenameMe/heritago/wiki/Activity-Diagrams)
   * [Sequence Diagrams](https://github.com/SWE574-RenameMe/heritago/wiki/Sequence-Diagrams)
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/heritago/wiki/Design-Decisions-and-Research)
-* [Meeting Minutes](https://github.com/SWE574-RenameMe/heritago/wiki/Meeting-Minutes)
+* [Meeting Notes](https://github.com/SWE574-RenameMe/heritago/wiki/Meeting-Notes)
 * [Team Members](https://github.com/SWE574-RenameMe/heritago/wiki/Team-Members)

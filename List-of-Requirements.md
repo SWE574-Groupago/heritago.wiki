@@ -1,1 +1,0 @@
-Functional and non-functional requirements will be placed here.

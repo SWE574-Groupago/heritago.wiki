@@ -11,6 +11,7 @@
   * [Class Diagram](https://github.com/SWE574-RenameMe/heritago/wiki/Class-Diagram)
   * [Activity Diagrams](https://github.com/SWE574-RenameMe/heritago/wiki/Activity-Diagrams)
   * [Sequence Diagrams](https://github.com/SWE574-RenameMe/heritago/wiki/Sequence-Diagrams)
+* [Software Tests](https://github.com/SWE574-RenameMe/heritago/wiki/Software-Tests)
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/heritago/wiki/Design-Decisions-and-Research)
 * [Meeting Notes](https://github.com/SWE574-RenameMe/heritago/wiki/Meeting-Notes)
 * [Team Members](https://github.com/SWE574-RenameMe/heritago/wiki/Team-Members)

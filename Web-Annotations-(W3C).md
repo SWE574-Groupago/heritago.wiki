@@ -13,10 +13,13 @@ This small image from [W3C's web annotation page](https://www.w3.org/TR/annotati
 
 The specification provides both a conceptual model that accommodates these use cases, and the vocabulary of terms that represents it. A specific JSON format called "RDF" is recommended for ease of creation and consumption of the annotations.
 
+
+## Examples
+
 [Web Annotation Examples](https://github.com/SWE574-Groupago/heritago/wiki/Web-Annotation-Examples)
 
 
-##References
+## References
 
 [W3C](https://www.w3.org/TR/annotation-model/)  
 [Wikipedia - Web Annotation](https://en.wikipedia.org/wiki/Web_annotation)

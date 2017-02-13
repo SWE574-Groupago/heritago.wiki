@@ -16,6 +16,7 @@ I tested DocentEDU using [[Bloomberg Middleeast|https://www.bloomberg.com/middle
 [[Original Bloomberg Middleeast|https://yadi.sk/i/fy0Ul4Yy3E2bSp]]
 
 4. A screenshot from [[my old BMISystem project|http://custom-env.fif3pardgp.eu-west-2.elasticbeanstalk.com]]'s main page.
+A bug appeared after highlighting a text from google chart. Highlighted text disappeared.
 
 [[Main Page with DocentEDU|https://yadi.sk/i/fEWD81VD3E2bV7]]
 

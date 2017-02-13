@@ -1,1 +1,1 @@
-Welcome to the heritago wiki!
+Welcome to the Heritago wiki!

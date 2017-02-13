@@ -22,4 +22,4 @@ A bug appeared after highlighting a text from google chart. Highlighted text dis
 
 5. A screenshot from original [[my old BMISystem project|http://custom-env.fif3pardgp.eu-west-2.elasticbeanstalk.com]]'s main page.
 
-[[Main Page original|https://https://yadi.sk/i/OIWYhpLa3E2bUS]]
+[[Main Page original|https://yadi.sk/i/OIWYhpLa3E2bUS]]

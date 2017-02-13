@@ -1,7 +1,7 @@
 
-- [Summary](#Summary)
-- [Examples](#Examples)
-- [References](#References)
+- [Summary](#summary)
+- [Examples](#examples)
+- [References](#references)
 
 
 ## Summary

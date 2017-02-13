@@ -14,3 +14,5 @@
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/heritago/wiki/Design-Decisions-and-Research)
 * [Meeting Notes](https://github.com/SWE574-RenameMe/heritago/wiki/Meeting-Notes)
 * [Team Members](https://github.com/SWE574-RenameMe/heritago/wiki/Team-Members)
+* [Web Annotations](https://github.com/SWE574-Groupago/heritago/wiki/Web-Annotations-(W3C))
+  * [Web Annotation Examples](https://github.com/SWE574-Groupago/heritago/wiki/Web-Annotation-Examples)

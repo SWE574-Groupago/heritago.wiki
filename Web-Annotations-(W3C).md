@@ -1,3 +1,9 @@
+
+- [Summary](#Summary)
+- [Examples](#Examples)
+- [References](#References)
+
+
 ## Summary
 
 Annotations are typically used to convey information about a resource or associations between resources; they can be described as bridges between different resources that provide a relation among them. Simple examples include a comment or tag on a single web page or image, or a blog post about a news article.

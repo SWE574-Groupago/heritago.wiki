@@ -3,8 +3,8 @@
 ## Installing
 To develop flask-profiler, fork and clone the git this repo.
 ```sh
-git clone https://github.com/SWE574-RenameMe/swe574-CoolName
-cd swe574-CoolName
+git clone https://github.com/SWE574-Groupago/heritago.git
+cd heritago
 ```
 
 @TODO: I assume, for now, python is the primary programming language. As soon as tech stack is decided, change the installation and test sections accordingly.

@@ -1,11 +1,11 @@
 List of probing questions for requirement analysis are presented below.
 
 1. What is the main motive for this application?
-*  to earn money
-*  socialize people through cultural heritages
-*  make people share their thoughts, memories, knowledge about a heritage item
-*  a good implementation example for Web Annotation
-*  or other
+   *   to earn money
+   *   socialize people through cultural heritages
+   *   make people share their thoughts, memories, knowledge about a heritage item
+   *   a good implementation example for Web Annotation
+   *   or other
 2. Will the Firefox browser plugin enable a user to annotate any Web page on the internet?
 3. Do we need to implement a web app along with the Firefox Add-on?
 4. If there will be a Web App along with the Firefox plugin, will all of the annotations made in the other sites be copied to the Web App? Otherwise, will the Web App just contain the annotations created within?

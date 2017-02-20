@@ -12,5 +12,6 @@
 | 1.  | Prepare questions and send them to Kartal.                                   | 20.02.2017 | Team     |
 | 2.  | Review the gathered questions to be asked to the customer.                   | 20.02.2017 | Kartal   |
 
+<br>
 
 [<< Back to Meeting Notes List](https://github.com/SWE574-Groupago/heritago/wiki/Meeting-Notes)

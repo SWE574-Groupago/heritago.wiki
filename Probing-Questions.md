@@ -15,14 +15,14 @@ List of probing questions for requirement analysis are presented below.
 8. What is the minimum information for each heritage item? A title, photo, location, source-URL etc? Concretely, is it allowed for a user to create a cultural heritage item by only providing the name of the item, let's say, "Turkish coffee"? Or at least one video or photo of Turkish coffee must be provided?
 9. Should we use categories or hashtags to identify the entity?
 10. Are following applicable for registration?
-- A Non-Registered user should be able to register the system.
-- Username for users' log in would be users e-mail.
-- Password for users' log in should exist.
-- The user should be logged in to the system with using his/her username and password.
-- The users’ password should be shown as masked password.
-- When the user forgets her/his password, s/he should recover it with his/her e-mail.
-- An e-mail to reset users’ password would be sent for password recovery.
-- The user should click the link inside the password recovery e-mail and change his/her password within the system.
+   *  A Non-Registered user should be able to register the system.
+   *  Username for users' log in would be users e-mail.
+   *  Password for users' log in should exist.
+   *  The user should be logged in to the system with using his/her username and password.
+   *  The users’ password should be shown as masked password.
+   *  When the user forgets her/his password, s/he should recover it with his/her e-mail.
+   *  An e-mail to reset users’ password would be sent for password recovery.
+   *  The user should click the link inside the password recovery e-mail and change his/her password within the system.
 11. Should the users be able to add private annotations? i.e. something that only they will see
 12. Is it okay to assume that all users will annotate in english or do we need to handle annotations in different languages
 13. Should each cultural heritage item be associated a web resource? For instance, a user may want to create an item on the mobile web, without providing a web resource. Or a user may want to add only a bit information, such as location or time for a current cultural heritage without showing a source or a web resource.
@@ -45,9 +45,9 @@ List of probing questions for requirement analysis are presented below.
 30. "The media files may exist on other platforms so long as the user has permission to share them. In other words, the wisdom of the crowds will also be recorded"??? What does it mean by "Other platforms" in the middle of the sentence above?
 31. How about retrieving information from the APIs? Would these information saved into the database of our project?
 32. How about non-functional requirements?
-- What would be the systems response time?
-- Should the system perform regular backups?
-- How secure the system should be?
+   *  What would be the systems response time?
+   *  Should the system perform regular backups?
+   *  How secure the system should be?
 33. From the project description a Firefox add-on is described. The mobile application is not mentioned. What will be the scope of the mobile application? Of course they (the add-on and the mobile app) will use the same API we will build. Is it okay if the mobile app is limited for some features? For instance it will be hard for a user to annotate a video, or photograph.
 34. The main structure for the system we think is ahead? Is it okay to build this kind of hierarchy?
 

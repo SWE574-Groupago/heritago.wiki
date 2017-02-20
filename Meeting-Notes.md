@@ -1,1 +1,3 @@
-Use this area to log meetings and note action items, also time spent during meeting.
+Select a date from the list below to see the meeting minutes:
+
+[19-Feb-2017 - Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Team-Meeting-1)

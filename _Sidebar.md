@@ -13,5 +13,6 @@
   * [Sequence Diagrams](https://github.com/SWE574-RenameMe/heritago/wiki/Sequence-Diagrams)
 * [Software Tests](https://github.com/SWE574-RenameMe/heritago/wiki/Software-Tests)
 * [Design Decisions and Research](https://github.com/SWE574-RenameMe/heritago/wiki/Design-Decisions-and-Research)
+  * [Tools] (https://github.com/SWE574-Groupago/heritago/wiki/Tools)
 * [Meeting Notes](https://github.com/SWE574-RenameMe/heritago/wiki/Meeting-Notes)
 * [Team Members](https://github.com/SWE574-RenameMe/heritago/wiki/Team-Members)

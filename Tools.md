@@ -7,3 +7,7 @@ W3 Github Test Project: [https://github.com/w3c/web-platform-tests](https://gith
 JSON-LD Validator (Playground)
 [http://json-ld.org/playground/](http://json-ld.org/playground/)
 
+
+Vocabulary Test
+W3 Vocabulary Tests: [http://w3c.github.io/test-results/annotation-vocab/all.html](http://w3c.github.io/test-results/annotation-vocab/all.html)
+Read Me: [http://w3c.github.io/test-results/annotation-vocab/README.md](http://w3c.github.io/test-results/annotation-vocab/README.md)

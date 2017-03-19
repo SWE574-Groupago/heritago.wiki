@@ -13,6 +13,6 @@
   * [Sequence Diagrams](Sequence-Diagrams)
 * [Software Tests](Software-Tests)
 * [Design Decisions and Research](Design-Decisions-and-Research)
-  * [Tools] (Tools)
+  * [Tools](Tools)
 * [Meeting Notes](Meeting-Notes)
 * [Team Members](Team-Members)

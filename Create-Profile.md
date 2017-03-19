@@ -1,5 +1,5 @@
-**ID: REQ101**  
-**Priority: High**
+**ID:** REQ101  
+**Priority:** High
 
 Users will be able to create new user profiles for themselves. This profile will allow the user to login to the system using the necessary information and perform operations that are not available to unauthenticated users.
 

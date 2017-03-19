@@ -6,3 +6,4 @@ A user will have to provide the following information to be bale to signup to th
 
 * E-mail Address
 * Password
+* Password Verification

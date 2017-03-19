@@ -1,0 +1,6 @@
+Users will be able to create new user profiles for themselves. This profile will allow the user to login to the system using the necessary information and perform operations that are not available to unauthenticated users.
+
+A user will have to provide the following information to be bale to signup to the system:
+
+* E-mail Address
+* Password

@@ -1,3 +1,5 @@
+**Priority: High**
+
 Users will be able to interact with the system both as an "unregistered user" and a "registered user". To become a registered user, a user needs to create a "User Profile" first. 
 
 After the account is created, users will be able to **Login** to the system, interact with it according to **User Permissions**, view their **Portfolio**, **Edit** their basic information, change their **Password** and **Logout** of the system.

@@ -101,7 +101,7 @@
 
 | | |
 | :-- | :-- |
-| Use Case | Create annotations in the item|
+| Use Case | Create annotations on the item|
 | Actors | User |
 | Description | User creates an annotation|
 | Flow of events | User clicks to an item, then selects a part of the description text. After, he/she clicks annotate and adds text, or multimedia annotation.  |
@@ -110,18 +110,18 @@
 
 | | |
 | :-- | :-- |
-| Use Case | Create annotations in the item|
+| Use Case | Create annotations on the item|
 | Actors | User |
 | Description | User creates an annotation|
 | Flow of events | User clicks to an item, then clicks multimedia section. If there is an image, clicks annotate button and selects a part of the image. Then adds the annotation. |
 
-**Display annotations in the item**
+**Display annotations on the item**
 
 | | |
 | :-- | :-- |
-| Use Case | Display annotations in the item|
+| Use Case | Display annotations on the item|
 | Actors | User |
-| Description | User displays annotations in the item|
+| Description | User displays annotations on the item|
 | Flow of events | User clicks to an item, then clicks "see all annotations". Then sees all the annotations made for the item, including which users they are created by.|
 
 **Filter annotations by user name or date**
@@ -140,7 +140,7 @@
 | Use Case | Flag abuses|
 | Actors | User |
 | Description | User flag abuses|
-| Flow of events | User finds an item in the system and sees the annotations. Then he/she finds an inappropriate annotation in the item. Then clicks "Report Abuse" and reports the item. |
+| Flow of events | User finds an item in the system and sees the annotations. Then he/she finds an inappropriate annotation on the item. Then clicks "Report Abuse" and reports the item. |
 
 **Edit abusive content**
 

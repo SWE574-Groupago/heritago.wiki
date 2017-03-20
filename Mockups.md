@@ -8,7 +8,7 @@
 
 ![Text-Annotation-Form](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542631.png?key=1887aa25652f94f04661d45f952d945a87146298)
 
-![All-Annotations-for-an-Item]https://muatik-culturalheritage.mybalsamiq.com/mockups/5542651.png?key=17c50d9c288b21a76f12d281f452191c09ea5885)
+![All-Annotations-for-an-Item](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542651.png?key=17c50d9c288b21a76f12d281f452191c09ea5885)
 
 ![Display-Image-Annotations](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542664.png?key=e7cc9258dc934a79ea379031d80e8b71f7fdd0bf)
 

@@ -1,1 +1,1 @@
-Plan outline will be here.
+Will be followed in: https://app.ganttpro.com

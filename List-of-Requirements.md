@@ -1,6 +1,3 @@
-## Heritago
-The objective of the Cultural Heritage Project is to assist the sustainable management of the country's cultural heritage in order to develop cultural tourism and, in time, gain additional revenues, through: (i) enhancement of the legal framework, development of policies, and strengthening of cultural institutions capacity to enable efficient management of the country's cultural assets; (ii) development and marketing of cultural products, including promotion and communication programs; and (iii) improving infrastructure and management of archaeological and historic sites to increase their appeal and tourism potential.
-
 ## List of Definitions
 Annotation: Annotation is the web annotation that is an online annotation associated with a web resource.
 Authenticated User: An “authenticated user” is a user that has logged into the system.

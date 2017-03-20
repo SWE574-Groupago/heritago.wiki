@@ -1,4 +1,4 @@
-![Create-Heritage-Item-Form](https://muatik-culturalheritage.mybalsamiq.com/projects/muatik-culturalheritage/Create-Heritage-Item-Form.jpeg)
+![Create-Heritage-Item-Form](https://originalmockups.com/thumbs/items/originalmockups/freebies/a4-letterhead-and-coffee-cup-mockup/a4-letterhead-and-coffee-cup-mockup-01-1170x780.jpg)
 
 ![Search-Tab](https://muatik-culturalheritage.mybalsamiq.com/projects/muatik-culturalheritage/Search-Tab)
 

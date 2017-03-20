@@ -1,8 +1,8 @@
 ![Create-Heritage-Item-Form](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542539.png?key=82407c2c54a80d05546fb7c6136adfed805a415c)
 
-![Search-Tab](https://muatik-culturalheritage.mybalsamiq.com/projects/muatik-culturalheritage/Search-Tab)
+![Search-Tab](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542561.png?key=1f4f427dc1488999e792c7fa2b589d966b88d6b4)
 
-![Item-Details-Tab](https://muatik-culturalheritage.mybalsamiq.com/projects/muatik-culturalheritage/Item-Details-Tab)
+![Item-Details-Tab](https://muatik-culturalheritage.mybalsamiq.com/mockups/5542568.png?key=16b38b634131a54aae46fc0c02bfbf880d266ae8)
 
 ![Annotation-Details](https://muatik-culturalheritage.mybalsamiq.com/projects/muatik-culturalheritage/Annotation-Details)
 

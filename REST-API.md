@@ -74,3 +74,132 @@ GET /heritages/\<ID\>
   ]
 }
 ```
+
+GET /heritage/1/annotations
+```JSON
+{
+  "heritageId": 1,
+  "annotations": [
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno11",
+      "type": "Annotation",
+      "creator": "http://574heritago.com/users/25/",
+      "created": "2017-01-02T17:00:00Z",
+      "body": {
+        "type": "Text",
+        "value": "The gate was built in 1829.",
+        "format": "text/plain"
+      },
+      "target": {
+        "id": "http://574heritago.com/heritages/3#description",
+        "type": "Text",
+        "format": "text/plain",
+        "selector": {
+          "type": "substring",
+          "value": {
+            "starts": 10,
+            "length": 30
+          }
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno11",
+      "type": "Annotation",
+      "creator": "http://574heritago.com/users/25/",
+      "created": "2017-01-02T17:00:00Z",
+      "body": {
+        "type": "Image",
+        "format": "image/png",
+        "source": "http://574heritago.com/resources/images/2/"
+      },
+      "target": {
+        "id": "http://574heritago.com/heritages/3#description",
+        "type": "Text",
+        "format": "text/plain",
+        "selector": {
+          "type": "substring",
+          "value": {
+            "starts": 10,
+            "length": 30
+          }
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno11",
+      "type": "Annotation",
+      "creator": "http://574heritago.com/users/25/",
+      "created": "2017-01-02T17:00:00Z",
+      "body": {
+        "type": "Video",
+        "format": "audio/mpeg",
+        "source": "http://574heritago.com/resources/videos/2/"
+      },
+      "target": {
+        "id": "http://574heritago.com/heritages/3#description",
+        "type": "Text",
+        "format": "text/plain",
+        "selector": {
+          "type": "substring",
+          "value": {
+            "starts": 10,
+            "length": 30
+          }
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno11",
+      "type": "Annotation",
+      "creator": "http://574heritago.com/users/25/",
+      "created": "2017-01-02T17:00:00Z",
+      "body": {
+        "type": "Location",
+        "format": "text/plain",
+        "source": "http://map.com/?someselection"
+      },
+      "target": {
+        "id": "http://574heritago.com/heritages/3#description",
+        "type": "Text",
+        "format": "text/plain",
+        "selector": {
+          "type": "substring",
+          "value": {
+            "starts": 10,
+            "length": 30
+          }
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno11",
+      "type": "Annotation",
+      "creator": "http://574heritago.com/users/25/",
+      "created": "2017-01-02T17:00:00Z",
+      "body": {
+        "type": "Audio",
+        "format": "audio/mp3",
+        "source": "http://574heritago.com/resources/90/"
+      },
+      "target": {
+        "id": "http://574heritago.com/heritages/3#description",
+        "type": "Text",
+        "format": "text/plain",
+        "selector": {
+          "type": "substring",
+          "value": {
+            "starts": 10,
+            "length": 30
+          }
+        }
+      }
+    }
+  ]
+}
+```

@@ -82,15 +82,18 @@ GET /heritage/1/annotations
   "votes": {
     "http://example.org/anno11": {
       "up": 9,
-      "down": 4
+      "down": 4,
+      "you": -1
     },
     "http://example.org/anno12": {
       "up": 5,
-      "down": 7
+      "down": 7,
+      "you": 0
     },
     "http://example.org/anno13": {
       "up": 9,
-      "down": 5
+      "down": 5,
+      "you": 1
     }
   },
   "annotations": [
@@ -271,4 +274,12 @@ OK 200
     }
   }
 }
+```
+
+
+
+```HTTP
+POST /heritages/1/annotations/5/votes
+
+vote=1
 ```

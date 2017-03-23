@@ -203,3 +203,58 @@ GET /heritage/1/annotations
   ]
 }
 ```
+
+POST /heritages/1/annotations
+
+```JSON
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "Annotation",
+  "body": {
+    "type": "Text",
+    "value": "The gate was built in 1829.",
+    "format": "text/plain"
+  },
+  "target": {
+    "id": "http://574heritago.com/heritages/3#description",
+    "type": "Text",
+    "format": "text/plain",
+    "selector": {
+      "type": "substring",
+      "value": {
+        "starts": 10,
+        "length": 30
+      }
+    }
+  }
+}
+```
+
+```http
+OK 200 
+
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "Annotation",
+  "creator": "http://574heritago.com/users/25/",
+  "created": "2017-01-02T17:00:00Z",
+  "id": "http://574heritago.com/heritages/1/annotations/4",
+  "body": {
+    "type": "Text",
+    "value": "The gate was built in 1829.",
+    "format": "text/plain"
+  },
+  "target": {
+    "id": "http://574heritago.com/heritages/3#description",
+    "type": "Text",
+    "format": "text/plain",
+    "selector": {
+      "type": "substring",
+      "value": {
+        "starts": 10,
+        "length": 30
+      }
+    }
+  }
+}
+```

@@ -79,6 +79,20 @@ GET /heritage/1/annotations
 ```JSON
 {
   "heritageId": 1,
+  "votes": {
+    "http://example.org/anno11": {
+      "up": 9,
+      "down": 4
+    },
+    "http://example.org/anno12": {
+      "up": 5,
+      "down": 7
+    },
+    "http://example.org/anno13": {
+      "up": 9,
+      "down": 5
+    }
+  },
   "annotations": [
     {
       "@context": "http://www.w3.org/ns/anno.jsonld",

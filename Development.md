@@ -7,20 +7,34 @@ git clone https://github.com/SWE574-Groupago/heritago.git
 cd heritago
 ```
 
-@TODO: I assume, for now, python is the primary programming language. As soon as tech stack is decided, change the installation and test sections accordingly.
+
+### Contributing to Django Backend App
 
 Install dependencies by using pip in a virtualenv
 ```sh
+cd heritago
 pip install virtualenv
-virtualenv env
-source env/bin/activate
+virtualenv venv
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Once this is done, check everything is installed as it should be:
+This backend application will require some 3rd services such as Elasticsearch, Redis etc. 
+To make them available in an easier way, there is a docker file that will start each service with
+desired configurations. 
+
+First, you need docker-daemon installed on your system. Then you just issue the following command and all the
+services will start to run.
+
 ```sh
-python setup.py test
+docker-compose up -d
 ```
+
+Once this is done, go and start the backend application.
+```sh
+python manage.py runserver
+```
+
 In any failure case, please report it in this repo's issues.
 
 If everything is okay so far, you are ready to contribute.

@@ -13,9 +13,9 @@ cd heritago
 Install dependencies by using pip in a virtualenv
 ```sh
 cd heritago
-pip install virtualenv
+pip install virtualenv 
 virtualenv venv
-source venv/bin/activate
+source venv/bin/activate | (for windows users) venv\Scripts\activate
 pip install -r requirements.txt
 ```
 

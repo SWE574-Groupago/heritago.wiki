@@ -13,7 +13,8 @@
 | 2.  | Deciding usable frameworks for both front-end and native android application.   |            | Front-end and Android dev. teams |
 | 2.  | Decide a region/point selector library for images.                              | 03.04.2017 | Front-end dev. team |
 | 3.  | Creating front-end prototypes.                                                  | 03.04.2017 | Front-end dev. team |
-
+| 4.  | Research whether ElasticSearch can be used as Django model or not.              | 10.04.2017 | Back-end dev. team |
+| 5.  | Creating heritage item Django models.                                           | 10.04.2017 | Back-end dev. team |
 
 <br>
 

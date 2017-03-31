@@ -3,7 +3,7 @@
 |   **Date & Time**    | 25 March 2017 / 15.00 - 19.00                                                               |
 |     **Attendees**    | Cem Sanal; Fatih Kucuk; Isik Mater; Kartal Erkoc; Mustafa Atik; Onur Tokoglu; Talat Çıkıkçı |
 |     **Location**     | Face to face Meeting in Lavazza Astoria.                                                    |
-|      **Notes**       | <ul><li>Groupago team is separated into three small teams which contain back-end, front-end and native android development teams.</li><li>Front-end development team: Cem Şanal, Kartal Erkoç, Yasemin Alpay</li><li>Back-end development team: Fatih Küçük, Işık Mater, Mustafa Atik, Talat Çıkıkçı </li><li>Native Android Application development team: Onur Tokoğlu</li></ul>   |
+|      **Notes**       | <ul><li>Groupago team is separated into three small teams which contain back-end, front-end and native android development teams.</li><li>Front-end development team: Cem Şanal, Kartal Erkoç, Yasemin Alpay</li><li>Back-end development team: Fatih Küçük, Işık Mater, Mustafa Atik, Talat Çıkıkçı </li><li>Native Android Application development team: Onur Tokoğlu, Mustafa Atik</li><li>Team members could change places when help needed.</li></ul>   |
 
 # To-Do's
 

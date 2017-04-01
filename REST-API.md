@@ -398,7 +398,12 @@ POST /heritages/1/annotations
 ```
 
 ```http
-OK 200 
+OK 201 CREATED
+Allow: PUT,GET,OPTIONS,HEAD,DELETE,PATCH
+Location: http://example.org/annotations/anno1
+Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"
+Content-Length: 591
+ETag: "_87e52ce126126"
 
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",

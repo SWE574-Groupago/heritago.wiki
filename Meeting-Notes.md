@@ -7,3 +7,5 @@ Select a date from the list below to see the meeting minutes:
 [23-March-2017 - Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Team-Meeting-3)
 
 [25-March-2017 - Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Team-Meeting-4)
+
+[02-April-2017 - Front-end Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Front-End-Team-Meeting-1)

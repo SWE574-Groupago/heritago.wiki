@@ -1,7 +1,7 @@
 |                      | Team Meeting MoM                                                                            |
 |:--------------------:|---------------------------------------------------------------------------------------------|
 |   **Date & Time**    | 02 April 2017 / 10.00 - 13.00                                                               |
-|     **Attendees**    | Cem Sanal; Fatih Kucuk; Kartal Erkoc; Yasemin Alpay                                         |
+|     **Attendees**    | Cem Sanal; Kartal Erkoc; Yasemin Alpay                                         |
 |     **Location**     | Online Meeting over Skype.                                                                  |
 |      **Notes**       | <ul><li> Discussion on [Chosen Material Admin Responsive + AngularJs Framework](https://wrapbootstrap.com/theme/material-admin-responsive-angularjs-WB011H985) performed and development of Heritago front-end pages using [Chosen Material Admin Responsive + AngularJs Framework](https://wrapbootstrap.com/theme/material-admin-responsive-angularjs-WB011H985) started. </li><li> Item-Details-Tab page discussed as an example.</li></ul>   |
 

@@ -11,6 +11,7 @@
 |-----|------------------------------------------------------------------------------|------------|--------------|
 | 1.  | Completing Item-Details-Tab page.                                            | 03.04.2017 | Kartal Erkoç |
 | 2.  | Completing image annotation prototype.                                       | 03.04.2017 | Cem Şanal    |
+| 2.  | Completing new item page                                                     | 03.04.2017 | Yasemin Alpay|
 
 <br>
 

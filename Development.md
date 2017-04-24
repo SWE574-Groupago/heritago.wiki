@@ -32,6 +32,7 @@ docker-compose up -d
 
 Once this is done, go and start the backend application.
 ```sh
+python manage.py migrate
 python manage.py runserver
 ```
 

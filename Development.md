@@ -62,7 +62,7 @@ It is highly encouraged to follow this link and understand git branching model e
 ## Submitting Changes
 
 * Push your changes to a topic branch in your fork of the repository.
-* Submit a Pull Request.
+* Submit a Pull Request. (for code reviews [this guideline](https://github.com/thoughtbot/guides/blob/master/code-review/README.md) will be followed)
 * Wait for maintainer feedback.
 
 

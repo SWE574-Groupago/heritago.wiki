@@ -3,7 +3,7 @@
 ## Installing
 To develop flask-profiler, fork and clone the git this repo.
 ```sh
-git clone https://github.com/SWE574-Groupago/heritago.git
+git clone https://github.com/forked-repository/heritago.git
 cd heritago
 ```
 

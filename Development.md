@@ -1,7 +1,7 @@
 #Development Policy
 
 ## Installing
-To develop flask-profiler, fork and clone the git this repo.
+To develop heritago, fork and clone the git this repo.
 ```sh
 git clone https://github.com/forked-repository/heritago.git
 cd heritago

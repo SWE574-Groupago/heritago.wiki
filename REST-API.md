@@ -76,7 +76,7 @@ GET /heritages/\<ID\>
 ```
 
 ```JSON
-GET /heritages?title=camii&owner=me
+GET /heritages?keyword=kemal
 
 [
   {

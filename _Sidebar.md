@@ -8,6 +8,7 @@
 * [Design](Design)
   * [Mockups](Mockups)
   * [Use Case Scenarios](Use-Case-Scenarios)
+    * [Use Case Examples](Use-Case-Examples)
   * [Class Diagram](Class-Diagram)
   * [Activity Diagrams](Activity-Diagrams)
   * [Sequence Diagrams](Sequence-Diagrams)

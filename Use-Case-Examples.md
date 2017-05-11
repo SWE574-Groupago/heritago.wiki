@@ -22,7 +22,7 @@ Pre-modern representations of the gift-giver from Church history and folklore, n
 
 In the English and later British colonies of North America, and later in the United States, British and Dutch versions of the gift-giver merged further. For example, in Washington Irving's History of New York (1809), Sinterklaas was Americanized into "Santa Claus" (a name first used in the American press in 1773) but lost his bishop's apparel, and was at first pictured as a thick-bellied Dutch sailor with a pipe in a green winter coat. Irving's book was a lampoon of the Dutch culture of New York, and much of this portrait is his joking invention.
 
-
+![The modern portrayal of Santa Claus ](http://s.hswstatic.com/gif/santa-claus-orig.jpg)
 
 
 # - HELVA
@@ -34,6 +34,9 @@ Region or state: Afghanistan, Albania, Armenia, Azerbaijan, Bosnia, Bulgaria, Cr
 The word halva entered the English language between 1840 and 1850 from the Yiddish halva, which came from the Turkish helva, itself ultimately derived from the Arabic: حلوى‎‎ ḥalwá, a sweet confection. The Arabic root حلو ḥelw means "sweet".
 
 The term helva is used by Turkish people, to describe tahin (crushed sesame seeds), flour, or semolina halva, called tahin helvası, un helvası, and irmik helvası, respectively. Yaz helvası is made of almond or walnut. Semolina halva (garnished with pine nuts) has a cultural significance in the melting pot of Turkish, Yazidi, and Kurdish tradition; and symbolizes the religious aspects of the progression to agriculture.
+
+![Different Types of Helva](http://www.sakaryarehberim.com/pictures/ozelslayt/resim647.jpg)
+
 
 # -SIMIT
 
@@ -51,6 +54,9 @@ The word simit comes from Arabic samīd (سميد) "white bread" or "fine flour"
 
 Simit has a long history in Istanbul. Archival sources show that the simit has been produced in Istanbul since 1525. Based on Üsküdar court records (Şer’iyye Sicili) dated 1593, the weight and price of simit was standardized for the first time. 
 
+![Simit](http://www.simit.web.tr/images/1-simit-kac-kalori.jpg)
+
+
 # - ASHURE
 
 Ashure (Turkish: Aşure) or Noah's Pudding is a Turkish dessert congee that is made of a mixture consisting of grains, fruits, dried fruits and nuts. In Turkey it is made all the year and served especially during Muharram, the first month of the Islamic calendar, as the 10th of Muharrem corresponds to the Day of Ashure. ("Ashura" means "tenth" in Arabic.) Ashure is part of the culinary tradition of Turkey as well as many of the surrounding countries like Greece; Christian and Jewish cultures as well as Muslims share similar versions of this dessert under a variety of names.
@@ -62,6 +68,9 @@ The word Ashure come from Arabic word Ashura Arabic: عاشوراء‎‎ ʻĀsh
 Also in Turkish, Ash(Aş) represents mixed porridge (or congee). It is derived from Persian word "Ashur" meaning mixing. Evliya Çelebi defines the Ashure in his travelbook, "Ashure is a porridge (aş) that should be cooked at the tenth of Muharram." 
 
 The word ash is also used for other porridge. For example, "Sütlaç" (Sütlü Aş)[citation needed] is like rice pudding or milky rice porridge.
+
+![Asure](http://i.internethaber.com/uploads/content/asure1jpgT9AQY0fG.jpg?v=1475103512)
+
 
 # - CAPPADOCIA
 
@@ -81,7 +90,10 @@ Following the Battle of Manzikert in 1071, various Turkish clans under the leade
 
 The area is a popular tourist destination, as it has many areas with unique geological, historic, and cultural features.
 
-# - TUTAKHAMUN
+![Kapadokya](http://media-room5.trivago.com/wp-content/uploads/sites/12/2016/11/24181012/Cappadocia-Cave-ResortSpa-Kapadokya-otelleri-genel.jpg)
+
+
+# - TUTANKHAMUN
 
 Father:	 Akhenaten
 Mother: "The Younger Lady"
@@ -94,6 +106,7 @@ Tutankhamun (/ˌtuːtənkɑːˈmuːn/;alternatively spelled with Tutenkh-, -amen
 The 1922 discovery by Howard Carter and Lord Carnarvon of Tutankhamun's nearly intact tomb received worldwide press coverage. It sparked a renewed public interest in ancient Egypt, for which Tutankhamun's mask, now in the Egyptian Museum, remains the popular symbol. Exhibits of artifacts from his tomb have toured the world.
 
 ## The Tomb and The Exibitions
+
 5,398 items were found in the tomb, including a solid gold coffin, face mask, thrones, archery bows, trumpets, a lotus chalice, food, wine, sandals, and fresh linen underwear. Howard Carter took 10 years to catalog the items.
 
 Relics from Tutankhamun's tomb are among the most traveled artifacts in the world. They have been to many countries, but probably the best-known exhibition tour was The Treasures of Tutankhamun tour, which ran from 1972 to 1979. This exhibition was first shown in London at the British Museum from 30 March until 30 September 1972. More than 1.6 million visitors saw the exhibition, some queuing for up to eight hours. It was the most popular exhibition in the Museum's history. The exhibition moved on to many other countries, including the USA, USSR, Japan, France, Canada, and West Germany. The Metropolitan Museum of Art organized the U.S. exhibition, which ran from 17 November 1976 through 15 April 1979. 
@@ -105,6 +118,9 @@ In 2005, Egypt's Supreme Council of Antiquities, in partnership with Arts and Ex
 The exhibition started in Los Angeles, then moved to Fort Lauderdale, Florida, Chicago and Philadelphia. The exhibition then moved to London before finally returning to Egypt in August 2008. An encore of the exhibition in the United States ran at the Dallas Museum of Art from October 2008 to May 2009. The tour continued to other U.S. cities. After Dallas the exhibition moved to the de Young Museum in San Francisco, followed by the Discovery Times Square Exposition in New York City.
 
 In 2011, the exhibition visited Australia for the first time, opening at the Melbourne Museum in April for its only Australian stop before Egypt's treasures returned to Cairo in December 2011.
+
+![Tutankhamun](http://www.tarihakli.com/wp-content/uploads/2017/01/Tutankamon-6.jpg)
+
 
 # - THANKSGIVING DINNER
 
@@ -119,6 +135,8 @@ According to what traditionally is known as "The First Thanksgiving," the 1621 f
 The use of the turkey in the USA for Thanksgiving precedes Lincoln's nationalization of the holiday in 1863. Alexander Hamilton proclaimed that no "Citizen of the United States should refrain from turkey on Thanksgiving Day," and many of the Founding Fathers (particularly Benjamin Franklin) had high regard for the wild turkey as an American icon, but turkey was uncommon as Thanksgiving fare until after 1800. By 1857, turkey had become part of the traditional dinner in New England.
 
 Turkey is the most common main dish of a Thanksgiving dinner, to the point where Thanksgiving is sometimes colloquially called “Turkey Day.” In 2006, American turkey growers were expected to raise 270 million turkeys, to be processed into five billion pounds of turkey meat valued at almost $8 billion, with one third of all turkey consumption occurring in the Thanksgiving-Christmas season, and a per capita consumption of almost 18 pounds (8.2 kg)
+
+![Thanksgiving Dinner](https://cbsla.files.wordpress.com/2015/11/o12.jpg)
 
 # - GOBEKLITEPE
 
@@ -144,6 +162,8 @@ Göbekli Tepe is regarded as an archaeological discovery of the greatest importa
 
 Not only its large dimensions, but the side-by-side existence of multiple pillar shrines makes the location unique. There are no comparable monumental complexes from its time. The roughly contemporary architecture at Jericho is devoid of artistic merit or large-scale sculpture, and Çatalhöyük, perhaps the most famous Anatolian Neolithic village, is 2,000 years later.
 
+![Gobekli Tepe](http://www.otelsanliurfa.com/wp-content/uploads/2014/06/g%C3%B6beklitepe.png)
+
 # - NASREDDIN HODJA
 
 Nasreddin Hodja was a Seljuq satirical Sufi, born in Hortu Village in Sivrihisar, Eskişehir Province, present-day Turkey and died in 13th century in Akşehir, near Konya, a capital of the Seljuk Sultanate of Rum, in today's Turkey. He is considered a populist philosopher and wise man, remembered for his funny stories and anecdotes. He appears in thousands of stories, sometimes witty, sometimes wise, but often, too, a fool or the butt of a joke. A Nasreddin story usually has a subtle humour and a pedagogic nature. The International Nasreddin Hodja fest is celebrated between 5 and 10 July in his hometown every year.
@@ -159,6 +179,9 @@ Claims about his origin are made by many ethnic groups. Many sources give the bi
 According to Prof. Mikail Bayram who made an extensive research on Nasreddin, his full name is Nasir ud-din Mahmood al-Khoyi, his title Ahi Evran (as being the leader of the ahi organization). According to him, Nasreddin was born in the city of Khoy in West Azerbaijan Province of Iran, had his education in Khorasan and became the pupil of famous Quran mufassir Fakhr al-Din al-Razi in Herat. He was sent to Anatolia by the Khalif in Baghdad to organize resistance and uprising against the Mongol invasion.
 
 Many peoples of the Near, Middle East, South Asia and Central Asia claim Nasreddin as their own (e.g., Turks, Afghans, Iranians and Uzbeks). His name is spelt in a wide variety of ways: Nasrudeen, Nasrudin, Nasruddin, Nasr ud-Din, Nasredin, Nasiruddin, Naseeruddin, Nasr Eddin, Nastradhin, Nasreddine, Nastratin, Nusrettin, Nasrettin, Nostradin, Nastradin and Nazaruddin. It is sometime preceded or followed by a title or honorific used in the corresponding cultures: "Hoxha", "Khwaje", "Hodja", "Hoja", "Hojja", "Hodscha", "Hodža", "Hoca", "Hogea", "Mullah", "Mulla", "Mula", "Molla", "Efendi", "Afandi", "Ependi" (أفندي ’afandī), "Hajji". 
+
+![Nasrettin Hoca](http://image.yenisafak.com/resim/imagecrop/2016/06/14/12/18/resized_1cc3d-4d058ad2nasrettinhocai01n6uuw.jpg)
+
 
 # - SAINT GEORGE
 
@@ -192,6 +215,9 @@ In the medieval romances, the lance with which Saint George slew the dragon was 
 
 Some evidence links the legend back to very old Egyptian and Phoenician sources in a late antique statue of Horus fighting a "dragon". This ties the legendary George, though not necessarily the historical George, to various ancient sources using mythological and linguistic arguments. In Egyptian mythology, the god Setekh murdered his brother Osiris. Horus, the son of Osiris, avenged his father's death by killing Setekh. This iconography of the horseman with spear overcoming evil was widespread throughout the Christian period.
 
+![Saint George](http://www.paradoxplace.com/Perspectives/Genl%20Images/Images/Portrait_Images/Saint%20George/Uccello-StGeorge2-BAR800.jpg)
+
+
 # - BAKLAVA
 
 Course:	                Dessert
@@ -214,3 +240,5 @@ Although the history of baklava is not well documented, its current form was pro
 There are three proposals for the pre-Ottoman roots of baklava: the Roman placenta cake, as developed through Byzantine cuisine, the Central Asian Turkic tradition of layered breads, or the Persian lauzinaq.
 
 The oldest (2nd century BCE) recipe that resembles a similar dessert is the honey covered baked layered-dough dessert placenta of Roman times, which Patrick Faas identifies as the origin of baklava: "The Greeks and the Turks still argue over which dishes were originally Greek and which Turkish. Baklava, for example, is claimed by both countries. Greek and Turkish cuisine both built upon the cookery of the Byzantine Empire, which was a continuation of the cooking of the Roman Empire. 
+
+![Baklava Cesitleri](https://www.kırmızıgülunlumamülleri.com.tr/site/o/59108/2016/01/711c1242924ed747476ad91ec014fa41.jpg?127076)

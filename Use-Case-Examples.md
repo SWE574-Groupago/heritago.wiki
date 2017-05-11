@@ -241,4 +241,4 @@ There are three proposals for the pre-Ottoman roots of baklava: the Roman placen
 
 The oldest (2nd century BCE) recipe that resembles a similar dessert is the honey covered baked layered-dough dessert placenta of Roman times, which Patrick Faas identifies as the origin of baklava: "The Greeks and the Turks still argue over which dishes were originally Greek and which Turkish. Baklava, for example, is claimed by both countries. Greek and Turkish cuisine both built upon the cookery of the Byzantine Empire, which was a continuation of the cooking of the Roman Empire. 
 
-![Baklava Cesitleri](https://www.kırmızıgülunlumamülleri.com.tr/site/o/59108/2016/01/711c1242924ed747476ad91ec014fa41.jpg)
+![Baklava Cesitleri](http://www.cesni-sofrasi.com/img/s3.png)

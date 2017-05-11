@@ -3,7 +3,7 @@
 |   **Date & Time**    | 07 May 2017 / 17.30 - 19.30                                                                 |
 |     **Attendees**    | Işık Mater, Kartal Erkoc; Mustafa Atik                                                      |
 |     **Location**     | Face to face Meeting.                                                          |
-|      **Notes**       | <ul><li> Integration. </li></ul> |
+|      **Notes**       | <ul><li> Integration process. </li></ul> |
 
 # To-Do's
 

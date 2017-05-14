@@ -10,7 +10,7 @@ cd heritago
 
 ### Contributing to Django Backend App
 
-Install dependencies by using pip in a virtualenv
+Install dependencies by using pip (Python 3) in a virtualenv
 ```sh
 cd heritago
 pip install virtualenv 

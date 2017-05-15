@@ -19,3 +19,5 @@ Select a date from the list below to see the meeting minutes:
 [07-May-2017 - Modest Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Modest-Team-Meeting-4)
 
 [11-May-2017 - Modest Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Modest-Team-Meeting-5)
+
+[14-May-2017 - Modest Team Meeting](https://github.com/SWE574-Groupago/heritago/wiki/Modest-Team-Meeting-6)
